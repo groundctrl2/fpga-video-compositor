@@ -221,3 +221,52 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RTL simulation artifacts
+sim_build/
+obj_dir/
+*.vvp
+*.vcd
+*.fst
+*.vpd
+*.wlf
+*.ghw
+results.xml
+transcript
+
+# FPGA build artifacts
+*.bit
+*.dcp
+*.jou
+*.wdb
+.Xil/
+
+# Raw video data
+*.rgb
+*.raw
+*.yuv
+
+# Local media files
+/media/original/*
+/media/input/*
+/media/output/*
+
+# Preserve media directory structure
+!/media/original/.gitkeep
+!/media/input/.gitkeep
+!/media/output/.gitkeep
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment configuration
+.env.local
